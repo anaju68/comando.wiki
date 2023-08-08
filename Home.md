@@ -1,7 +1,7 @@
 # 1 - Comandos básicos para Linux
 
  
-## Comando para arquivos:
+## _Comando para arquivos_:
 
 Para navegar pelos arquivos e diretórios Linux, use o comando **cd**. Ele requer ou um caminho completo ou o nome de um diretório, dependendo do diretório atual em que você estiver.
 
