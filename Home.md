@@ -26,12 +26,35 @@ Para criar um novo diretório chamado **Songs** dentro de **Music**, use este co
 
 **mkdir Music/Songs**
 
-`**Comando para deletar pastas**`:
+**Comando para deletar pastas**:
 
 Para excluir permanentemente um diretório vazio, use o [comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux/). Lembre-se de que o usuário que executa esse comando deve ter privilégios **sudo** no diretório pai.
 
 Por exemplo, você deseja remover um subdiretório vazio chamado** personal1** e sua pasta principal** mydir**:
 
 **rmdir -p mydir/personal1**
+
+
+`Comando para exibir arquivos`: 
+
+O comando ls é usado para visualizar conteúdos em um diretório. Por padrão, esse comando vai mostrar os conteúdos apenas do diretório atual em que você estiver.
+
+Se você quiser ver o conteúdo de outros diretórios, digite **ls** e, então, o caminho do diretório. Por exemplo, digite **ls /home/username/Documents** para ver os conteúdos de **Documents**.
+
+Existem variações que você pode usar com o comando** Is**:
+
+**ls** -**R** vai listar todos os arquivos nos subdiretórios.
+**ls** -**a** vai mostrar todos os arquivos ocultos.
+**ls** -**lh** vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB.
+
+
+
+
+
+
+
+
+
+
 
 
