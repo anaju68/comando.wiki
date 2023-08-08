@@ -13,7 +13,7 @@ Use **cd** ~**[username]** para acessar o diretório inicial de outro usuário.
 
 Use **cd** (com um hífen) para mover para os diretórios anteriores
 
-## Comando para criar pastas: 
+## _Comando para criar pastas_: 
 
 Use o comando **mkdir** para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles.
 
@@ -30,7 +30,7 @@ Para criar um novo diretório chamado **Songs** dentro de **Music**, use este co
 
 **mkdir Music/Songs**
 
-## Comando para deletar pastas:
+## _Comando para deletar pastas_:
 
 Para excluir permanentemente um diretório vazio, use o [comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux/). Lembre-se de que o usuário que executa esse comando deve ter privilégios **sudo** no diretório pai.
 
@@ -39,7 +39,7 @@ Por exemplo, você deseja remover um subdiretório vazio chamado** personal1** e
 **rmdir -p mydir/personal1**
 
 
-## Comando para exibir arquivos: 
+## _Comando para exibir arquivos_: 
 
 O comando ls é usado para visualizar conteúdos em um diretório. Por padrão, esse comando vai mostrar os conteúdos apenas do diretório atual em que você estiver.
 
@@ -55,7 +55,7 @@ Existem variações que você pode usar com o comando** Is**:
 
 
 
-## Comando para copiar arquivos:
+## _Comando para copiar arquivos_:
 
 Use o comando cp para copiar arquivos ou diretórios e seu conteúdo. Abaixo, listamos alguns exemplos.
 
@@ -68,7 +68,7 @@ Para copiar arquivos para um diretório, digite os nomes dos arquivos seguidos d
 **cp nomedoarquivo1.txt nomedoarquivo2.txt nomedoarquivo3.txt /home/username/Documents**
 
 
-## Comando para mover arquivos:
+##_ Comando para mover arquivos_:
 
 
 O uso mais comum do comando **mv** é mover arquivos, mas ele também pode ser usado para renomear arquivos.
