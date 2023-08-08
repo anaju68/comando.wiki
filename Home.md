@@ -26,8 +26,12 @@ Para criar um novo diretório chamado **Songs** dentro de **Music**, use este co
 
 **mkdir Music/Songs**
 
+**Comando para deletar pastas**:
 
+Para excluir permanentemente um diretório vazio, use o [comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux/). Lembre-se de que o usuário que executa esse comando deve ter privilégios **sudo** no diretório pai.
 
+Por exemplo, você deseja remover um subdiretório vazio chamado** personal1** e sua pasta principal** mydir**:
 
+**rmdir -p mydir/personal1**
 
 
