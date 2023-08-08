@@ -5,8 +5,8 @@ comando para arquivos: Para navegar pelos arquivos e diretórios Linux, use o co
 
 Existem alguns atalhos que você pode usar para navegar mais rapidamente.:
 
-Use **cd**- .. (com dois pontos seguidos) para subir diretório acima
+Use **cd** .. (com dois pontos seguidos) para subir diretório acima
 
-Use **cd**- ~**[username]** para acessar o diretório inicial de outro usuário.
+Use **cd** ~**[username]** para acessar o diretório inicial de outro usuário.
 
-Use **cd**- (com um hífen) para mover para os diretórios anteriores
+Use **cd** (com um hífen) para mover para os diretórios anteriores
