@@ -44,7 +44,9 @@ Se você quiser ver o conteúdo de outros diretórios, digite **ls** e, então, 
 Existem variações que você pode usar com o comando** Is**:
 
 **ls** -**R** vai listar todos os arquivos nos subdiretórios.
+
 **ls** -**a** vai mostrar todos os arquivos ocultos.
+
 **ls** -**lh** vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB.
 
 
